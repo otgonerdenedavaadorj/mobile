@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "956907937682",
+    "project_id": "lastapp-7f484",
+    "storage_bucket": "lastapp-7f484.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956907937682:android:316850c0eafbc3a9b5ab4b",
+        "android_client_info": {
+          "package_name": "com.example.lastapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2vyYvYe16yNDwC4ndHLX_NH2K1QXBY6c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
